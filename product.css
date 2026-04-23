@@ -1,0 +1,47 @@
+.products{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card{
+    border-radius: 3rem;
+    width: 45%;
+}
+
+.prod-top{
+    height: 400px;
+    width: 100%;
+}
+
+.prod-mid{
+    display: inline-block;
+    justify-content: space-between;
+}
+
+.prod-buttom{
+    width: 100%;
+}
+
+.prod-top img{width: 100%;}
+.prod-buttom button{
+    width: 100%;
+    height: 2.5rem;
+    border-radius: 5rem;
+    border: none;
+    background-color: hsl(327, 100%, 73%);
+    color: hsl(310, 100%, 95%);
+    font-size: 1.05rem;
+    cursor: pointer;
+    &:hover {background-color: hsl(327, 78%, 57%);}
+    &:active{background-color: hsl(310, 98%, 67%);}
+}
+
+.prod-mid p {font-size: 1.2rem;}
+.prod-mid p:nth-child(1){
+    font-weight: bold;
+}
+
+@media(min-width: 992px) {
+    .card{width: 30%;}
+}
+
